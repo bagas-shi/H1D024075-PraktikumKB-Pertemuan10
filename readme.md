@@ -1,5 +1,5 @@
-Nama: Farhan Hakim
-NIM: H1D024064
+Nama: Bagas Cahya Setiadi
+NIM: H1D024075
 
 Implementasi Algoritma Genetika untuk menyelesaikan *Knapsack Problem* sesuai dengan tugas praktikum Pertemuan 10.
 
